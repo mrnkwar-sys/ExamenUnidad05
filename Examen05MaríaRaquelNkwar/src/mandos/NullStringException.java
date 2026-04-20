@@ -1,0 +1,13 @@
+package mandos;
+
+public class NullStringException extends Exception {
+	/**
+	 * 
+	 */
+	private static final long serialVersionUID = 1L;
+	
+	@Override
+	public String toString() {
+		return "ERROR: Cadena vacía o de valor nulo insertado";
+	}
+}
